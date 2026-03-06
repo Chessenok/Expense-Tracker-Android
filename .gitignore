@@ -1,0 +1,42 @@
+# Gradle
+.gradle/
+build/
+*Test.kt
+# Local configuration
+local.properties
+
+# Android Studio
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Build folders
+*/build/
+
+# Generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Log files
+*.log
+
+# Kotlin
+*.kotlin_module
+
+# Keystore files
+*.jks
+*.keystore
+
+# Android Studio 3+
+.navigation/
+
+.DS_Store
+Thumbs.db
+
+google-services.json
+
+# Temporary files
+*.tmp
+*.temp
